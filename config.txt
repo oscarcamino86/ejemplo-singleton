@@ -1,0 +1,4 @@
+# Archivo de Configuracion
+modo=produccion
+host=localhost
+puerto=8080
